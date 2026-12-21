@@ -25,9 +25,9 @@ features: # 可选的
 postList: none
 hideRightBar: true
 notices: # 可选的
-- id: RuleGo-1.0.0
-  title: 📢 RuleGo v1.0.0发布！
-  content: '<div><p>2026/10/19</p><ul> <li>🎯 首个1.0稳定版：公开API冻结承诺（v1.x遵循语义化版本），历史废弃API已全部移除</li><li>🖥️ 多副本部署：分布式Locker、定时任务跨副本去重、消息端点选主单活，接入Redis即用</li><li>🔄 版本管理：规则链保存记版本快照、一键回滚、草稿不占版本额度、全局变量热更新</li><li>🛡️ 引擎加固：消息hop预算防失控循环、join语义修正、业务日志事件、跨链调用溯源</li><li>🤖 AI走向边缘：轻量ReAct组件ai/agent（纯标准库、32位可编译）、ai/jev决策节点、远程MCP工具</li><li>🏭 IoT：新增BACnet/IP（共11个工业协议族）、批量合并读一次往返、全协议工程量换算</li><li>🌊 流计算：StreamSQL v1.3.0流-流JOIN（WITHIN窗口）进规则链</li><li>🎨 编辑器：运行耗时瀑布图、运行记录对比、循环分组守卫、保存双轨与版本回滚</li></ul><p style="text-align: center;"><a href="https://github.com/rulego/rulego/blob/main/doc/CHANGELOG.md" target="_blank">查看详情</a></p></div>'
+- id: RuleGo-1.1.0
+  title: 📢 RuleGo v1.1.0发布！
+  content: '<div><p>2026/12/21</p><ul> <li>🔗 多实例规则链：引擎 WithVars + 服务端实例管理，一份定义按多组参数并行运行，支持试跑与实例日志聚合</li><li>🧩 引擎扩展：宿主状态作用域 StateScopes / StateProvider SPI，JS 编译程序跨引擎共享</li><li>🛡️ 安全加固：默认密钥首启自动生成并轮换、管理面与 MCP 同源校验、MCP 工具鉴权与租户隔离、TLS 默认校验</li><li>🚀 一键部署：Docker / Helm / K8s / 裸机 install.sh，支持 RULEGO_* 环境变量覆盖与 /api/v1/ping 探活</li><li>🤖 AI：工具图片直达多模态、拒图自动降级，远程 MCP 超时与重连</li><li>🎨 编辑器：多实例与调试、节点配置右面板、表达式可视化编辑、变量联想</li><li>🔧 修复：嵌套 join 提前完成、共享 endpoint 路由重建、delay 覆盖竞态等</li></ul><p style="text-align: center;"><a href="https://github.com/rulego/rulego/blob/main/doc/CHANGELOG.md" target="_blank">查看详情</a></p></div>'
   isHtmlContent: true
 ---
 
